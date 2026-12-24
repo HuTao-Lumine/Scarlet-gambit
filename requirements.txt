@@ -1,0 +1,15 @@
+# Core Computer Vision & Numerical Computing
+opencv-python-headless>=4.8.0
+numpy>=1.24.0,<3.0.0
+
+# Fast Screen Capture
+mss>=9.0.0
+
+# HUD & Hand Level-Up OCR (auto-installs torch, torchvision, Pillow, scipy, scikit-image)
+easyocr>=1.7.1
+
+# Global Hotkeys (F8 / F9 / F10 / F11)
+pynput>=1.7.6
+
+# Auto-locate Silver Palace game window on Windows
+pywin32>=306; sys_platform == "win32"

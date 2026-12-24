@@ -1,0 +1,87 @@
+{
+  "ranks": [
+    "10",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "A",
+    "J",
+    "K",
+    "Q"
+  ],
+  "suits": [
+    "Feather",
+    "Moon",
+    "Rose",
+    "Snowflake"
+  ],
+  "suit_profiles": {
+    "Feather": {
+      "median_bgr": [
+        122.0,
+        131.0,
+        95.0
+      ],
+      "mean_hue": 82.0,
+      "median_sat": 73.0,
+      "median_val": 131.0,
+      "sample_count": 18
+    },
+    "Moon": {
+      "median_bgr": [
+        98.0,
+        174.0,
+        209.0
+      ],
+      "mean_hue": 21.0,
+      "median_sat": 136.0,
+      "median_val": 209.0,
+      "sample_count": 12
+    },
+    "Rose": {
+      "median_bgr": [
+        71.0,
+        67.0,
+        138.0
+      ],
+      "mean_hue": 178.6,
+      "median_sat": 131.0,
+      "median_val": 138.0,
+      "sample_count": 12
+    },
+    "Snowflake": {
+      "median_bgr": [
+        113.0,
+        75.0,
+        57.0
+      ],
+      "mean_hue": 110.4,
+      "median_sat": 128.0,
+      "median_val": 113.0,
+      "sample_count": 14
+    }
+  },
+  "rank_crop": [
+    5,
+    7,
+    37,
+    39
+  ],
+  "small_suit_crop": [
+    11,
+    40,
+    29,
+    55
+  ],
+  "center_suit_crop": [
+    24,
+    48,
+    88,
+    128
+  ]
+}
